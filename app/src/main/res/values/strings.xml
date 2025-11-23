@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Historical Book</string>
+    <string name="historical_events_today">Historical Events Today</string>
+    <string name="swipe_to_view_events">Swipe to view events</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading...</string>
+    <string name="error_loading">Error loading events</string>
+    <string name="no_events">No events for selected category</string>
+    <string name="fact">Fact:</string>
+    <string name="share">Share</string>
+</resources>
